@@ -1,0 +1,6 @@
+{
+  "name": "Grandstage Q&A",
+  "description": "A fast-paced Question and Answer trivia game with Classic, Timed Blitz, and Survival modes across six curated knowledge categories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
